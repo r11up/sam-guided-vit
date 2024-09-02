@@ -1,0 +1,18 @@
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=0.9.12
+opencv-python-headless>=4.8.0
+numpy>=1.24
+scipy>=1.11
+scikit-learn>=1.3
+pandas>=2.0
+Pillow>=10.0
+pyyaml>=6.0
+matplotlib>=3.7
+tqdm>=4.66
+pytest>=7.4
+
+# SAM2 (zero-shot segmentation, Section III-B). Heavyweight + checkpoint-
+# dependent, so it's kept separate; install explicitly when you need
+# scripts/prepare_dataset.py or the full inference pipeline:
+#   pip install "sam2 @ git+https://github.com/facebookresearch/sam2.git"
