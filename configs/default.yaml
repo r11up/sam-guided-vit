@@ -1,0 +1,51 @@
+# EpigraphNet default configuration, mirroring the hyperparameters reported
+# in the paper (Sections II-B, II-C, III-B, III-C, IV-A). Override any of
+# these via --config path/to/custom.yaml (scripts/train.py, evaluate.py).
+
+sam2:
+  model_cfg: sam2_hiera_l.yaml
+  checkpoint: checkpoints/sam2_hiera_large.pt
+  device: cuda
+  mask_logit_threshold: 0.0     # tau
+  min_component_area: 100       # A_min (pixels)
+  centroid_fallback_px: 20.0    # delta (pixels)
+  input_size: 1024
+
+class_balance:
+  min_train_samples_per_class: 50
+  synthetic_shear_deg: 10.0
+  synthetic_scale_range: [0.9, 1.1]
+  min_samples_to_keep_class: 10
+
+augmentation:
+  horizontal_flip_p: 0.5
+  rotation_deg: 15.0
+  color_jitter_brightness: 0.2
+  color_jitter_contrast: 0.2
+
+vit:
+  # ImageNet-21k supervised weights (paper Section III-C / IV-C).
+  model_name: vit_base_patch16_224.augreg_in21k
+  pretrained: true
+  image_size: 224
+  num_classes: 132
+  drop_path_rate: 0.1
+
+train:
+  epochs: 50
+  warmup_epochs: 5
+  batch_size: 32
+  lr: 0.0001
+  weight_decay: 0.01
+  optimizer: adamw
+  scheduler: cosine
+  mixed_precision: true
+  num_workers: 8
+  seed: 42
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+
+data_root: data/processed
+manifest_csv: data/processed/manifest.csv
+output_dir: outputs

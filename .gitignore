@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+
+# Data & checkpoints (large, not committed)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+checkpoints/*.pt
+checkpoints/*.pth
+!checkpoints/.gitkeep
+
+outputs/
+*.log
+
+.DS_Store
+.idea/
+.vscode/
+
+# Original PDF drop; canonical copy tracked at docs/paper.pdf
+/iEEE_SPLetters_noauth.pdf
