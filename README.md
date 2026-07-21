@@ -1,6 +1,5 @@
 # EpigraphNet
 
-
 EpigraphNet is a segmentation-guided transformer pipeline for automated
 recognition of Elamite cuneiform signs from photographs of degraded clay
 tablets (Persepolis Fortification Archive). It reaches **86.41% top-1
@@ -147,8 +146,6 @@ Spearman correlation, confused-pair extraction, stratified splitting, rare-
 class oversampling, and inverse-frequency class weighting — all runnable on
 CPU with no external data, SAM2, or GPU.
 
-## Notes on faithfulness to the paper
-
 - All morphology thresholds/kernels, SAM2 hyperparameters (`τ=0.0`,
   `A_min=100`, `δ=20`), augmentation policy, oversampling floor (50
   samples/class), optimizer/schedule, and split ratios match the paper's
@@ -172,16 +169,6 @@ CPU with no external data, SAM2, or GPU.
 - YOLOv7 is referenced but not vendored (see `YOLOV7_NOTES`) since it's a
   full external detection-training framework, not a drop-in classifier.
 
-## Citation
-
-```bibtex
-@article{epigraphnet2026,
-  title   = {Zero-Shot Segmentation and Transformer-Based Recognition of
-             Elamite Cuneiform Symbols from Degraded Tablet Images},
-  journal = {IEEE Signal Processing Letters},
-  year    = {2026}
-}
-```
 
 ## License
 
