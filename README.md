@@ -1,10 +1,5 @@
 # EpigraphNet
 
-Unofficial, functional reimplementation of **"Zero-Shot Segmentation and
-Transformer-Based Recognition of Elamite Cuneiform Symbols from Degraded
-Tablet Images"** (IEEE Signal Processing Letters, 2026). Full paper:
-[docs/paper.pdf](docs/paper.pdf) · tool/model summary:
-[docs/tools_and_models_summary.md](docs/tools_and_models_summary.md).
 
 EpigraphNet is a segmentation-guided transformer pipeline for automated
 recognition of Elamite cuneiform signs from photographs of degraded clay
