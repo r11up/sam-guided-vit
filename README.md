@@ -169,8 +169,28 @@ CPU with no external data, SAM2, or GPU.
 - YOLOv7 is referenced but not vendored (see `YOLOV7_NOTES`) since it's a
   full external detection-training framework, not a drop-in classifier.
 
+## Authors
+
+- **Utsav Poudel**  
+  School of Computer Science and Engineering, Vellore Institute of Technology (VIT), Vellore, India  
+  Technology Innovation Hub, Indian Institute of Technology Mandi, India E: utsav.poudel2021@vitalum.ac.in
+
+- **Rasik Bhattarai**  
+  College of Technology and Engineering, Westcliff University, USA E: rasik.bhattarai@westcliff.edu
+
+- **Siddhartha Pathak**  
+  School of Science & Technology, York St John University, London, UK  E: siddhartha.pathak@yorksj.ac.uk
+
+- **Raghavendra Ramachandra**  
+  Department of Information Security & Communication Technology, Norwegian University of Science & Technology, Norway E: raghavendra.ramachandra@ntnu.no
+
+- **Gaurav Jaswal**  
+  Technology Innovation Hub, Indian Institute of Technology Mandi, India  E: gaurav@tih.iitmandi.ac.in
+
+---
 
 ## License
 
-MIT — see [LICENSE](LICENSE). The PFA/OCHRE data and the SAM2/timm model
-weights are subject to their own respective licenses/terms.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
+**Note:** The Persepolis Fortification Archive (PFA)/OCHRE dataset and the pretrained **SAM2** and **timm** model weights are distributed under their own respective licenses and terms of use. Users are responsible for complying with those licenses when using these resources.
